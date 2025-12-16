@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #0a1f44;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.ativo {
+  color: #1e90ff;
+  font-weight: bold;
+}
+
+.btn,
+.btn-comprar {
+  display: inline-block;
+  background-color: #1e90ff;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn:hover,
+.btn-comprar:hover {
+  background-color: #0b63c7;
+}
+
+.banner {
+  background: linear-gradient(rgba(10,31,68,0.7), rgba(10,31,68,0.7)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.banner-texto h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.banner-texto p {
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.beneficios {
+  background-color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.beneficios h2 {
+  margin-bottom: 40px;
+}
+
+.beneficios-itens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.beneficio {
+  background-color: #f4f6f8;
+  padding: 25px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.beneficio:hover {
+  transform: translateY(-5px);
+}
+
+.vitrine {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.vitrine h2 {
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.preco {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #1e90ff;
+  margin: 10px 0;
+}
+
+.contato-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.contato-form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.contato-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contato-form input,
+.contato-form select,
+.contato-form textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+footer {
+  background-color: #0a1f44;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .produto-detalhe,
+  .contato-container {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-texto h2 {
+    font-size: 2rem;
+  }
+}
+
+.produtos-relacionados {
+  width: 100%;
+  padding: 40px 20px;
+  background-color: #f8f8f8;
+}
+
+.produtos-relacionados h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.lista-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card-produto {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 420px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.card-produto:hover {
+  transform: translateY(-5px);
+}
+
+.card-produto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-produto h3 {
+  margin: 12px 0 5px;
+  font-size: 18px;
+}
+
+.card-produto p {
+  font-size: 14px;
+  color: #555;
+  min-height: 40px;
+}
+
+.card-produto .preco {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 10px 0;
+  color: #000;
+}
+
+.btn-ver {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-ver:hover {
+  background-color: #0056b3;
+}

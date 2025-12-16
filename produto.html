@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos - TechStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TechStore</h1>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produto.html">Produtos</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+</header>
+
+<main class="produto-detalhe">
+
+  <section class="produtos-relacionados">
+    <h2>Produtos Relacionados</h2>
+
+    <div class="lista-produtos">
+
+      <div class="card-produto">
+        <img src="https://images.unsplash.com/photo-1763891378295-5d9bd5c48745?q=80&w=2127&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Iphone 17">
+        <h3>Iphone 17 Pro</h3>
+        <p>Desempenho rápido e design moderno.</p>
+        <span class="preco">R$ 9.699,00</span>
+        <a href="#" class="btn-ver" onclick="comprarProduto('Iphone 17 Pro', 9699)">
+          Comprar Produto
+        </a>
+      </div>
+
+      <div class="card-produto">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1026&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Macbook Pro">
+        <h3>Macbook Pro</h3>
+        <p>Ideal para trabalho e estudos.</p>
+        <span class="preco">R$ 4.299,00</span>
+        <a href="#" class="btn-ver" onclick="comprarProduto('Macbook Pro', 4299)">
+          Comprar Produto
+        </a>
+      </div>
+
+      <div class="card-produto">
+        <img src="https://images.unsplash.com/photo-1660844817855-3ecc7ef21f12?q=80&w=786&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Smartwatch">
+        <h3>Smartwatch</h3>
+        <p>Monitore sua saúde e atividades.</p>
+        <span class="preco">R$ 275,00</span>
+        <a href="#" class="btn-ver" onclick="comprarProduto('Smartwatch', 275)">
+          Comprar Produto
+        </a>
+      </div>
+
+      <div class="card-produto">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e" alt="Fone Bluetooth">
+        <h3>Fone Bluetooth</h3>
+        <p>Som potente e sem fios.</p>
+        <span class="preco">R$ 90,00</span>
+        <a href="#" class="btn-ver" onclick="comprarProduto('Fone Bluetooth', 90)">
+          Comprar Produto
+        </a>
+      </div>
+
+      <div class="card-produto">
+        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=1115&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Ipad Plus">
+        <h3>Ipad Plus</h3>
+        <p>Ideal para estudos e entretenimento.</p>
+        <span class="preco">R$ 3.499,00</span>
+        <a href="#" class="btn-ver" onclick="comprarProduto('Ipad Plus', 3499)">
+          Comprar Produto
+        </a>
+      </div>
+
+      <div class="card-produto">
+        <img src="https://plus.unsplash.com/premium_photo-1677870728087-2257ce93bfe9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Teclado Gamer">
+        <h3>Teclado Gamer</h3>
+        <p>Alta performance para games.</p>
+        <span class="preco">R$ 85,00</span>
+        <a href="#" class="btn-ver" onclick="comprarProduto('Teclado Gamer', 85)">
+          Comprar Produto
+        </a>
+      </div>
+
+      <div class="card-produto">
+        <img src="https://media.istockphoto.com/id/960058256/pt/foto/gaming-mouse-isolated-on-white-background.jpg?s=1024x1024&w=is&k=20&c=3pSq2O_LRi_WW1rCsREJ6huG9ibYI8HWAaZzHiY92Os=" alt="Mouse Gamer">
+        <h3>Mouse Gamer</h3>
+        <p>Precisão e conforto para jogos.</p>
+        <span class="preco">R$ 50,00</span>
+        <a href="#" class="btn-ver" onclick="comprarProduto('Mouse Gamer', 50)">
+          Comprar Produto
+        </a>
+      </div>
+
+      <div class="card-produto">
+        <img src="https://media.istockphoto.com/id/1290675246/pt/foto/used-metal-gaming-headphones-with-microphone-and-scratches-isolated-on-white.jpg?s=1024x1024&w=is&k=20&c=SlgRnUJ0QFfWgoPgFnBiNslG01v8sSWpR640MmmALx0=" alt="Headset Gamer">
+        <h3>Headset Gamer</h3>
+        <p>Imagem nítida e fluida.</p>
+        <span class="preco">R$ 199,00</span>
+        <a href="#" class="btn-ver" onclick="comprarProduto('Headset Gamer', 199)">
+          Comprar Produto
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2025 - TechStore</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
